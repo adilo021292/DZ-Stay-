@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع سياحي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>مرحبا بكم في جزيرة الأحلام</h1>
+  </header>
+
+  <main>
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="جزيرة سياحية">
+    <p>استمتع بأجمل المناظر الطبيعية والأنشطة المائية في جزيرة الأحلام.</p>
+    <button id="bookButton">احجز الآن</button>
+
+    <!-- نموذج الحجز -->
+    <div id="bookingForm" class="hidden">
+      <h2>نموذج الحجز</h2>
+      <form id="form">
+        <label for="name">الاسم:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" required>
+
+        <label for="date">تاريخ الحجز:</label>
+        <input type="date" id="date" required>
+
+        <button type="submit">أرسل الحجز</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
